@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# GitHub Pages mirror of https://mumtdstudio.com
+# The canonical site is https://mumtdstudio.com
